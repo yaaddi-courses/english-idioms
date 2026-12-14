@@ -1,0 +1,26 @@
+{
+  "id": "a4d8e2c61f93",
+  "title": "English Idioms",
+  "description": "Master everyday and workplace English idioms — moods, time, money, decisions, relationships, setbacks, teamwork, and register — so you understand what native speakers really mean and use idioms naturally. For grammar and commonly mangled sayings, see Fix Common English Mistakes.",
+  "image": "cover.png",
+  "file": "english-idioms.yaaddi",
+  "yaaddiFile": "english-idioms.yaaddi",
+  "version": "0.1.0",
+  "minAppVersion": "1.2.0",
+  "tags": [
+    "english",
+    "idioms",
+    "vocabulary",
+    "communication",
+    "everyday",
+    "workplace",
+    "beginner"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "notes": "First release: 14 decks, 15 articles, and 317 cards on everyday and workplace English idioms."
+    }
+  ]
+}
