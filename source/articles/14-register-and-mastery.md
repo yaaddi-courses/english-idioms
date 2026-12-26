@@ -1,12 +1,6 @@
-# Idiom Register and Versatile Everyday Expressions
+# Versatile Everyday Expressions
 
-**Covers:** Idiom register, In the same boat, Wrap your head around, By and large, At a loss, Take for granted
-
-## Why idiom register matters as much as meaning {#idiom-register}
-
-Knowing what an idiom means is only half the skill. The other half is knowing *where* it sounds natural. That sense of formality—whether a phrase fits casual chat with friends, neutral conversation, or a formal workplace presentation—is called **idiom register**.
-
-Think about two idioms you already learned. Saying "Our project is **on the same page**" or "Let's look at **the bottom line**" fits smoothly in an executive boardroom. Saying "Fixing that server outage was a **piece of cake**" to an upset client, or telling a judge not to "**spill the beans**," clashes with the moment because the register is too casual. Matching register lets you sound fluent without ever sounding awkward.
+**Covers:** In the same boat, Wrap your head around, By and large, At a loss, Take for granted
 
 ## Two versatile idioms for shared situations and understanding {#in-the-same-boat}
 
@@ -32,26 +26,25 @@ When a twist leaves you staring blankly with no idea how to respond, you are **a
 
 Finally, notice what happens when reliable comforts fade into the background and we stop feeling grateful for them: we **take for granted** the very things we depend on most. People often take clean water, steady health, or patient friends for granted until something disrupts them.
 
-## Worked example: checking idiom register before you speak {#example}
+## Worked example: picking the right idiom {#example}
 
-Let's sort four idioms by where they fit best so you can adjust tone naturally.
+Let's match four situations to the idiom that says it best.
 
-| Idiom | Typical register | Natural setting |
-|---|---|---|
-| **Piece of cake** | Casual | Chatting with friends or close teammates |
-| **By and large** | Neutral to formal | Essays, news summaries, and work reports |
-| **In the same boat** | Neutral | Everyday conversation and team check-ins |
-| **The bottom line** | Workplace-ready | Business meetings and decision summaries |
+| Situation | Idiom |
+|---|---|
+| A test took only five easy minutes | **Piece of cake** |
+| Summing up a mostly good year | **By and large** |
+| The whole team lost access to email | **In the same boat** |
+| Closing a meeting with the main result | **The bottom line** |
 
-Checking register takes one second and keeps your English sounding natural in every room.
+Start from what you want to say, then choose the phrase that carries that meaning.
 
 ## A common slip to watch for {#common-mistake}
 
-A common slip is cramming too many idioms into a single paragraph to sound more advanced. Even native speakers use idioms sparingly—one well-placed phrase carries far more punch than five packed together. Pick one idiom whose meaning and register fit the exact moment, and let plain English do the rest.
+A common slip is cramming too many idioms into a single paragraph to sound more advanced. Even native speakers use idioms sparingly—one well-placed phrase carries far more punch than five packed together. Pick one idiom whose meaning and tone fit the exact moment, and let plain English do the rest. When you are unsure whether an idiom fits, say the plain meaning instead. A clear sentence is always better than a clever one that leaves your listener guessing.
 
 ## Key points {#key-points}
 
-- Idiom register is the formality level of an expression—casual, neutral, or workplace-ready.
 - In the same boat expresses shared hardship, and wrap your head around means making sense of a complex idea.
 - By and large summarizes what is generally true on the whole, and at a loss describes complete puzzlement.
 - Take for granted warns against undervaluing something you assume will always stay.

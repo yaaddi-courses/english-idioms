@@ -1,33 +1,88 @@
 section,deck,pack,level,keywords,terms,kind,main_card_id
 Everyday Idiom Foundations,How Idioms Work,An idiom carries a figurative meaning different from its literal words.,1,Idiom|Literal meaning|Figurative meaning,Idiom|Literal meaning|Figurative meaning,teach,1
-Everyday Idiom Foundations,How Idioms Work,Three everyday idioms cover starting chats easy tasks and rare events.,1,Break the ice|Piece of cake|Once in a blue moon,Break the ice|Piece of cake|Once in a blue moon,teach,9
-Everyday Idiom Foundations,Moods & Feelings,Everyday mood idioms express feeling sick overjoyed or deeply sad.,1,Under the weather|On cloud nine|Down in the dumps,Under the weather|On cloud nine|Down in the dumps,teach,17
-Everyday Idiom Foundations,Moods & Feelings,Tension idioms describe sudden nerves careful behavior and losing temper.,1,Cold feet|Walk on eggshells|Lose your cool,Cold feet|Walk on eggshells|Lose your cool,teach,25
-Everyday Idiom Foundations,Time & Deadlines,Urgency idioms capture last-second rescues and racing against deadlines.,1,In the nick of time|At the eleventh hour|Beat the clock,In the nick of time|At the eleventh hour|Beat the clock,teach,33
-Everyday Idiom Foundations,Time & Deadlines,Workday time idioms cover stopping for the day nonstop effort and waiting.,1,Call it a day|Around the clock|Kill time,Call it a day|Around the clock|Kill time,teach,41
-"Money, Effort & Daily Choices",Money & Value,Price and budget idioms describe high costs draining savings and spending less.,2,Cost an arm and a leg|Break the bank|Tighten your belt,Cost an arm and a leg|Break the bank|Tighten your belt,teach,49
-"Money, Effort & Daily Choices",Money & Value,Everyday money idioms cover paying bills covering basics and cheap abundance.,2,Foot the bill|Make ends meet|A dime a dozen,Foot the bill|Make ends meet|A dime a dozen,teach,57
-"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Hard-work idioms describe extra care late-night study and doing a fair share.,2,Go the extra mile|Burn the midnight oil|Pull your weight,Go the extra mile|Burn the midnight oil|Pull your weight,teach,65
-"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Overwork and shortcut idioms warn against lower quality overcommitting and exhaustion.,2,Cut corners|Bite off more than you can chew|Burn the candle at both ends,Cut corners|Bite off more than you can chew|Burn the candle at both ends,teach,73
+Everyday Idiom Foundations,How Idioms Work,Break the ice eases awkward silence.,1,Break the ice,Break the ice,teach,9
+Everyday Idiom Foundations,How Idioms Work,Piece of cake means very easy.,1,Piece of cake,Piece of cake,teach,318
+Everyday Idiom Foundations,How Idioms Work,Once in a blue moon means rarely.,1,Once in a blue moon,Once in a blue moon,teach,321
+Everyday Idiom Foundations,Moods & Feelings,Under the weather means slightly sick.,1,Under the weather,Under the weather,teach,17
+Everyday Idiom Foundations,Moods & Feelings,On cloud nine means extremely happy.,1,On cloud nine,On cloud nine,teach,323
+Everyday Idiom Foundations,Moods & Feelings,Down in the dumps means feeling sad.,1,Down in the dumps,Down in the dumps,teach,326
+Everyday Idiom Foundations,Moods & Feelings,Cold feet means sudden nerves.,1,Cold feet,Cold feet,teach,25
+Everyday Idiom Foundations,Moods & Feelings,Losing your cool means getting angry.,1,Lose your cool,Lose your cool,teach,434
+Everyday Idiom Foundations,Moods & Feelings,Walking on eggshells means acting very carefully.,1,Walk on eggshells,Walk on eggshells,teach,328
+Everyday Idiom Foundations,Time & Deadlines,In the nick of time means barely.,1,In the nick of time,In the nick of time,teach,33
+Everyday Idiom Foundations,Time & Deadlines,At the eleventh hour means very late.,1,At the eleventh hour,At the eleventh hour,teach,331
+Everyday Idiom Foundations,Time & Deadlines,Beating the clock means finishing in time.,1,Beat the clock,Beat the clock,teach,334
+Everyday Idiom Foundations,Time & Deadlines,Call it a day means stop working.,1,Call it a day,Call it a day,teach,41
+Everyday Idiom Foundations,Time & Deadlines,Killing time means passing time.,1,Kill time,Kill time,teach,436
+Everyday Idiom Foundations,Time & Deadlines,Around the clock means all day and night.,1,Around the clock,Around the clock,teach,336
+"Money, Effort & Daily Choices",Money & Value,Tighten your belt means spend less.,2,Tighten your belt,Tighten your belt,teach,49
+"Money, Effort & Daily Choices",Money & Value,Costing an arm and a leg means expensive.,2,Cost an arm and a leg,Cost an arm and a leg,teach,438
+"Money, Effort & Daily Choices",Money & Value,Breaking the bank means costing too much.,2,Break the bank,Break the bank,teach,441
+"Money, Effort & Daily Choices",Money & Value,Foot the bill means paying it.,2,Foot the bill,Foot the bill,teach,57
+"Money, Effort & Daily Choices",Money & Value,Making ends meet means covering basic costs.,2,Make ends meet,Make ends meet,teach,443
+"Money, Effort & Daily Choices",Money & Value,A dime a dozen means very common.,2,A dime a dozen,A dime a dozen,teach,446
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Pulling your weight means sharing work.,2,Pull your weight,Pull your weight,teach,65
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Going the extra mile means extra effort.,2,Go the extra mile,Go the extra mile,teach,448
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Burning the midnight oil means working late.,2,Burn the midnight oil,Burn the midnight oil,teach,339
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Cut corners brings lower quality.,2,Cut corners,Cut corners,teach,73
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Biting off too much means overcommitting.,2,Bite off more than you can chew,Bite off more than you can chew,teach,450
+"Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Burning the candle at both ends exhausts you.,2,Burn the candle at both ends,Burn the candle at both ends,teach,342
 "Money, Effort & Daily Choices","Effort, Grit & Shortcuts",Checkpoint combining everyday foundations moods time money and effort idioms.,2,Break the ice|Under the weather|In the nick of time|Cost an arm and a leg|Cut corners,,review,81
-"Money, Effort & Daily Choices",Decisions & Courage,Choice idioms describe facing tough tasks hesitating and adapting on the fly.,2,Bite the bullet|On the fence|Play it by ear,Bite the bullet|On the fence|Play it by ear,teach,89
-"Money, Effort & Daily Choices",Decisions & Courage,Caution idioms cover delaying future worry pausing overnight and staying skeptical.,2,Cross that bridge when you come to it|Sleep on it|Take it with a grain of salt,Cross that bridge when you come to it|Sleep on it|Take it with a grain of salt,teach,97
-"People, Conversation & Truth",Getting Along & Conflict,Social idioms describe agreeing intentionally ignoring someone and resolving tension.,3,See eye to eye|Give the cold shoulder|Clear the air,See eye to eye|Give the cold shoulder|Clear the air,teach,105
-"People, Conversation & Truth",Getting Along & Conflict,Conflict idioms cover making peace making fights worse and permanently ruining ties.,3,Bury the hatchet|Add fuel to the fire|Burn bridges,Bury the hatchet|Add fuel to the fire|Burn bridges,teach,113
-"People, Conversation & Truth",Speaking & Secrets,Secret and subtext idioms cover revealing hidden facts and spotting implied meaning.,3,Spill the beans|Let the cat out of the bag|Read between the lines,Spill the beans|Let the cat out of the bag|Read between the lines,teach,121
-"People, Conversation & Truth",Speaking & Secrets,Speaking-style idioms cover dodging topics being direct and saying something awkward.,3,Beat around the bush|Get straight to the point|Put your foot in your mouth,Beat around the bush|Get straight to the point|Put your foot in your mouth,teach,129
-"People, Conversation & Truth","Clarity, Truth & Honesty",Accuracy idioms describe being completely right chasing false leads and falling short.,3,Hit the nail on the head|Bark up the wrong tree|Miss the mark,Hit the nail on the head|Bark up the wrong tree|Miss the mark,teach,137
-"People, Conversation & Truth","Clarity, Truth & Honesty",Honesty idioms cover ignored obvious issues harmless fibs and playful teasing.,3,Elephant in the room|White lie|Pull someone's leg,Elephant in the room|White lie|Pull someone's leg,teach,145
+"Money, Effort & Daily Choices",Decisions & Courage,On the fence means you must decide.,2,On the fence,On the fence,teach,89
+"Money, Effort & Daily Choices",Decisions & Courage,Playing it by ear means improvising.,2,Play it by ear,Play it by ear,teach,452
+"Money, Effort & Daily Choices",Decisions & Courage,Biting the bullet means facing something unpleasant.,2,Bite the bullet,Bite the bullet,teach,345
+"Money, Effort & Daily Choices",Decisions & Courage,Sleep on it means think overnight.,2,Sleep on it,Sleep on it,teach,97
+"Money, Effort & Daily Choices",Decisions & Courage,Take it with a grain of salt: doubt.,2,Take it with a grain of salt,Take it with a grain of salt,teach,454
+"Money, Effort & Daily Choices",Decisions & Courage,Cross that bridge later: handle problems when needed.,2,Cross that bridge when you come to it,Cross that bridge when you come to it,teach,347
+"People, Conversation & Truth",Getting Along & Conflict,See eye to eye means agree.,3,See eye to eye,See eye to eye,teach,105
+"People, Conversation & Truth",Getting Along & Conflict,Clearing the air means easing tension.,3,Clear the air,Clear the air,teach,456
+"People, Conversation & Truth",Getting Along & Conflict,Giving the cold shoulder means ignoring someone.,3,Give the cold shoulder,Give the cold shoulder,teach,349
+"People, Conversation & Truth",Getting Along & Conflict,Bury the hatchet means make peace.,3,Bury the hatchet,Bury the hatchet,teach,113
+"People, Conversation & Truth",Getting Along & Conflict,Adding fuel to the fire worsens conflict.,3,Add fuel to the fire,Add fuel to the fire,teach,352
+"People, Conversation & Truth",Getting Along & Conflict,Burning bridges damages relationships for good.,3,Burn bridges,Burn bridges,teach,355
+"People, Conversation & Truth",Speaking & Secrets,Read between the lines means spot subtext.,3,Read between the lines,Read between the lines,teach,121
+"People, Conversation & Truth",Speaking & Secrets,Spilling the beans reveals a secret.,3,Spill the beans,Spill the beans,teach,357
+"People, Conversation & Truth",Speaking & Secrets,Letting the cat out reveals secrets.,3,Let the cat out of the bag,Let the cat out of the bag,teach,359
+"People, Conversation & Truth",Speaking & Secrets,Beat around the bush means dodge.,3,Beat around the bush,Beat around the bush,teach,129
+"People, Conversation & Truth",Speaking & Secrets,Getting straight to the point is direct.,3,Get straight to the point,Get straight to the point,teach,458
+"People, Conversation & Truth",Speaking & Secrets,Foot in your mouth means saying something tactless.,3,Put your foot in your mouth,Put your foot in your mouth,teach,362
+"People, Conversation & Truth","Clarity, Truth & Honesty",Hit the nail on the head means exact.,3,Hit the nail on the head,Hit the nail on the head,teach,137
+"People, Conversation & Truth","Clarity, Truth & Honesty",Barking up the wrong tree means mistaken blame.,3,Bark up the wrong tree,Bark up the wrong tree,teach,365
+"People, Conversation & Truth","Clarity, Truth & Honesty",Missing the mark means falling short.,3,Miss the mark,Miss the mark,teach,368
+"People, Conversation & Truth","Clarity, Truth & Honesty",Elephant in the room is an ignored issue.,3,Elephant in the room,Elephant in the room,teach,145
+"People, Conversation & Truth","Clarity, Truth & Honesty",A white lie is a harmless fib.,3,White lie,White lie,teach,460
+"People, Conversation & Truth","Clarity, Truth & Honesty",Pulling someone's leg means teasing them.,3,Pull someone's leg,Pull someone's leg,teach,371
 "People, Conversation & Truth","Clarity, Truth & Honesty",Checkpoint combining decisions relationships speaking and truth idioms.,3,Bite the bullet|See eye to eye|Spill the beans|Hit the nail on the head|Elephant in the room,,review,153
-"Success, Setbacks & Change","Wins, Luck & Opportunity",Good-fortune idioms cover big wins ideal blends and hidden upsides in bad luck.,4,Hit the jackpot|Best of both worlds|Blessing in disguise,Hit the jackpot|Best of both worlds|Blessing in disguise,teach,161
-"Success, Setbacks & Change","Wins, Luck & Opportunity",Opportunity idioms cover losing a chance acting fast and finding a bright side.,4,Miss the boat|Strike while the iron is hot|Silver lining,Miss the boat|Strike while the iron is hot|Silver lining,teach,169
-"Success, Setbacks & Change",Setbacks & Starting Over,Restart idioms describe losing progress redesigning plans and hitting sudden obstacles.,4,Back to square one|Back to the drawing board|Hit a snag,Back to square one|Back to the drawing board|Hit a snag,teach,177
-"Success, Setbacks & Change",Setbacks & Starting Over,Pressure idioms describe final breaking points hidden scale and enduring hard times.,4,Last straw|Tip of the iceberg|Weather the storm,Last straw|Tip of the iceberg|Weather the storm,teach,185
-"Success, Setbacks & Change",Workplace Alignment & Initiative,Teamwork idioms cover shared understanding brief check-ins and keeping people informed.,4,On the same page|Touch base|Keep someone in the loop,On the same page|Touch base|Keep someone in the loop,teach,193
-"Success, Setbacks & Change",Workplace Alignment & Initiative,Ownership idioms cover whose turn it is stepping up to help and shifting blame.,4,The ball is in your court|Step up to the plate|Pass the buck,The ball is in your court|Step up to the plate|Pass the buck,teach,201
-"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Strategy idioms cover creative thinking easy wins and avoiding duplicate work.,5,Think outside the box|Low-hanging fruit|Reinvent the wheel,Think outside the box|Low-hanging fruit|Reinvent the wheel,teach,209
-"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Business idioms cover core outcomes slow bureaucracy and testing an argument.,5,The bottom line|Red tape|Play devil's advocate,The bottom line|Red tape|Play devil's advocate,teach,217
-"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Office-dynamics idioms cover leading trends unfair rule shifts and hiding mistakes.,5,Ahead of the curve|Move the goalposts|Sweep under the rug,Ahead of the curve|Move the goalposts|Sweep under the rug,teach,225
-"Strategy, Workplace & Idiom Mastery",Register & Versatile Expressions,Idiom register guides tone while two versatile idioms cover shared hardship and comprehension.,5,Idiom register|In the same boat|Wrap your head around,Idiom register|In the same boat|Wrap your head around,teach,233
-"Strategy, Workplace & Idiom Mastery",Register & Versatile Expressions,High-frequency everyday idioms express general truth confusion and undervaluing something.,5,By and large|At a loss|Take for granted,By and large|At a loss|Take for granted,teach,241
-"Strategy, Workplace & Idiom Mastery",Register & Versatile Expressions,Final checkpoint combining wins setbacks workplace strategy and idiom mastery.,5,Blessing in disguise|Back to square one|On the same page|The bottom line|Red tape,,review,249
+"Success, Setbacks & Change","Wins, Luck & Opportunity",Blessing in disguise is a hidden benefit.,4,Blessing in disguise,Blessing in disguise,teach,161
+"Success, Setbacks & Change","Wins, Luck & Opportunity",Hitting the jackpot means sudden great success.,4,Hit the jackpot,Hit the jackpot,teach,373
+"Success, Setbacks & Change","Wins, Luck & Opportunity",Best of both worlds means two advantages.,4,Best of both worlds,Best of both worlds,teach,376
+"Success, Setbacks & Change","Wins, Luck & Opportunity",Strike while the iron is hot: act quickly.,4,Strike while the iron is hot,Strike while the iron is hot,teach,169
+"Success, Setbacks & Change","Wins, Luck & Opportunity",Missing the boat means losing a chance.,4,Miss the boat,Miss the boat,teach,378
+"Success, Setbacks & Change","Wins, Luck & Opportunity",A silver lining is something good inside trouble.,4,Silver lining,Silver lining,teach,380
+"Success, Setbacks & Change",Setbacks & Starting Over,Back to square one means restart.,4,Back to square one,Back to square one,teach,177
+"Success, Setbacks & Change",Setbacks & Starting Over,Hitting a snag means meeting a problem.,4,Hit a snag,Hit a snag,teach,462
+"Success, Setbacks & Change",Setbacks & Starting Over,Back to the drawing board means planning again.,4,Back to the drawing board,Back to the drawing board,teach,383
+"Success, Setbacks & Change",Setbacks & Starting Over,Tip of the iceberg signals a larger issue.,4,Tip of the iceberg,Tip of the iceberg,teach,185
+"Success, Setbacks & Change",Setbacks & Starting Over,Weathering the storm means surviving hard times.,4,Weather the storm,Weather the storm,teach,464
+"Success, Setbacks & Change",Setbacks & Starting Over,The last straw finally ends someone's patience.,4,Last straw,Last straw,teach,386
+"Success, Setbacks & Change",Workplace Alignment & Initiative,On the same page means shared goals.,4,On the same page,On the same page,teach,193
+"Success, Setbacks & Change",Workplace Alignment & Initiative,Keeping someone in the loop means informing.,4,Keep someone in the loop,Keep someone in the loop,teach,466
+"Success, Setbacks & Change",Workplace Alignment & Initiative,Touching base means checking in briefly.,4,Touch base,Touch base,teach,388
+"Success, Setbacks & Change",Workplace Alignment & Initiative,Pass the buck means shift blame.,4,Pass the buck,Pass the buck,teach,201
+"Success, Setbacks & Change",Workplace Alignment & Initiative,Stepping up to the plate means taking charge.,4,Step up to the plate,Step up to the plate,teach,468
+"Success, Setbacks & Change",Workplace Alignment & Initiative,Ball in your court means you act next.,4,The ball is in your court,The ball is in your court,teach,390
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Low-hanging fruit means easy wins.,5,Low-hanging fruit,Low-hanging fruit,teach,209
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Reinventing the wheel wastes effort.,5,Reinvent the wheel,Reinvent the wheel,teach,470
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Thinking outside the box means being creative.,5,Think outside the box,Think outside the box,teach,392
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Red tape means slow rules.,5,Red tape,Red tape,teach,217
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",The bottom line means the key point.,5,The bottom line,The bottom line,teach,472
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",A devil's advocate argues the other side.,5,Play devil's advocate,Play devil's advocate,teach,474
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Move the goalposts means shift rules.,5,Move the goalposts,Move the goalposts,teach,225
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Ahead of the curve means leading trends.,5,Ahead of the curve,Ahead of the curve,teach,395
+"Strategy, Workplace & Idiom Mastery","Strategy, Efficiency & Bureaucracy",Sweeping under the rug means hiding problems.,5,Sweep under the rug,Sweep under the rug,teach,397
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,In the same boat means sharing the same trouble.,5,In the same boat,In the same boat,teach,233
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,Wrapping your head around means understanding.,5,Wrap your head around,Wrap your head around,teach,477
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,By and large means generally.,5,By and large,By and large,teach,241
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,At a loss means not knowing what to do.,5,At a loss,At a loss,teach,400
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,Taking someone for granted means undervaluing them.,5,Take for granted,Take for granted,teach,403
+"Strategy, Workplace & Idiom Mastery",Versatile Expressions,Final checkpoint combining wins setbacks workplace strategy and idiom mastery.,5,Blessing in disguise|Back to square one|On the same page|The bottom line|Red tape,,review,249
