@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "english-idioms.yaaddi",
   "yaaddiFile": "english-idioms.yaaddi",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "minAppVersion": "1.2.0",
   "tags": [
     "english",
@@ -31,6 +31,11 @@
       "version": "0.3.0",
       "date": "2026-12-26",
       "notes": "Removed the intro theory pack so the course starts straight into everyday idioms, and refined wording."
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-12-27",
+      "notes": "Sharper card pictures and four redrawn ones."
     }
   ],
   "toc": [
